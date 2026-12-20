@@ -48,7 +48,7 @@ const RotatingBanner = () => {
         <div className={`absolute inset-0 transition-opacity duration-700 ${active === 0 ? "opacity-100 z-10" : "opacity-0 z-0"}`}>
           <div className="absolute inset-0 grid grid-cols-1 sm:grid-cols-2">
             <img
-              src="https://images.pexels.com/photos/5329316/pexels-photo-5329316.jpeg?auto=compress&cs=tinysrgb&w=800"
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80"
               alt=""
               className="w-full h-full object-cover"
             />
